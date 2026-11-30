@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:17:30.035Z",
+  "generatedAt": "2026-11-30T15:36:24.483Z",
   "items": [
     {
       "id": "youtube-QOHqGDCmi5c",
@@ -47,32 +47,6 @@
       "wasLivestream": true,
       "actualStartTime": "2026-11-22T20:47:52Z",
       "actualEndTime": "2026-11-22T20:50:07Z"
-    },
-    {
-      "id": "twitch-vod-2937716393",
-      "platform": "twitch",
-      "type": "episode",
-      "title": "TESTDF",
-      "message": "Watch the completed B&B Backyard Podcast Twitch broadcast.",
-      "url": "https://www.twitch.tv/videos/2937716393",
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/2e482eac8eb346a29edb_bandbpodcast_322418248794_1795380667//thumb/thumb0-640x360.jpg",
-      "publishedAt": "2026-11-22T20:51:11Z",
-      "videoId": "2937716393",
-      "actualStartTime": "2026-11-22T20:51:11Z",
-      "actualEndTime": "2026-11-22T20:51:11Z"
-    },
-    {
-      "id": "twitch-vod-2937713178",
-      "platform": "twitch",
-      "type": "episode",
-      "title": "TESTDF",
-      "message": "Watch the completed B&B Backyard Podcast Twitch broadcast.",
-      "url": "https://www.twitch.tv/videos/2937713178",
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/0ab45988f4e8f5df7d26_bandbpodcast_322418189274_1795380462//thumb/thumb0-640x360.jpg",
-      "publishedAt": "2026-11-22T20:47:49Z",
-      "videoId": "2937713178",
-      "actualStartTime": "2026-11-22T20:47:49Z",
-      "actualEndTime": "2026-11-22T20:47:49Z"
     }
   ],
   "latestYouTube": {
